@@ -136,7 +136,7 @@ def start_command_handler(message):
         elif message.text == '💰 Ціни':
             bot.send_message(message.chat.id,'💰')
             bot.send_message(message.chat.id,
-                             '🚚 *Доставка води\n\nПрайс:\n\n1шт - 150₴/19л\n2шт - 125₴/19л\n3-4шт - 120₴/19л\n5-14шт - 110₴/19л\n15+шт - договірна*',
+                             '🚚 *Доставка води\n\nПрайс:\n\n1шт - 180₴/19л\n2-3шт - 150₴/19л\n4шт - 130₴/19л\n5-14шт - 110₴/19л\n15+шт - договірна*',
                              parse_mode='Markdown')
         elif message.text == '📌 Інформація':
             bot.send_message(message.chat.id,

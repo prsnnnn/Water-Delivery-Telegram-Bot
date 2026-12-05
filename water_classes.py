@@ -24,7 +24,7 @@ class AdminService:
         return [a['tgid'] for a in admins.find({}, {'tgid': 1})]
         #return [871076127]
 class PricingService:
-    FIXED_PRICES = {1: 150, 2: 250, 3: 360, 4: 480}
+    FIXED_PRICES = {1: 180, 2: 300, 3: 450, 4: 520}
     @staticmethod
     def calculate(val):
         if val in PricingService.FIXED_PRICES:
